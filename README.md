@@ -19,15 +19,6 @@ vision models that watched assembly lines and chemical plants in real time.
 - **Computer vision.** Real-time video analytics, detection, segmentation and OCR, optimized with TensorRT.
 - **Backend.** Django and FastAPI services, ingestion pipelines, and mobile tracking SDKs.
 
-### 🧰 Loadout
-
-| | |
-|---|---|
-| **LLM & agents** | LLM agents · tool calling · RAG · MCP · text-to-SQL · evaluation · LangChain · LangSmith · pgvector |
-| **ML & vision** | PyTorch · TensorFlow · TensorRT · PyMC · scikit-learn · OpenCV · CLIP · SAM |
-| **Backend & data** | Python · SQL · Django · FastAPI · PostgreSQL · ClickHouse · Redis · Kafka |
-| **Infrastructure** | AWS · Docker · Linux · Jenkins · Git |
-
 ### ☀️ Get in touch
 
 I'm always up for talking about agents, applied ML or hard data problems.
