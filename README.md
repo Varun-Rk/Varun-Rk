@@ -1,7 +1,7 @@
 <h1 align="center">Varun Marthand</h1>
 <p align="center"><b>AI Engineer</b> · Pune, India</p>
 <p align="center">
-  <a href="https://varun-rk.github.io"><b>🚀 Fly through my portfolio, all the way to the Sun →</b></a>
+  <a href="https://varun-rk.github.io"><b> Check out my portfolio for a closer look at my projects and work →</b></a>
 </p>
 
 ---
